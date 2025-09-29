@@ -5,7 +5,6 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Post, PostsResponse, SearchParams } from '@/types';
 
-// تابع برای دریافت پست‌ها
 async function getPosts(limit: number = 5, skip: number = 0): Promise<PostsResponse> {
   const res = await fetch(`https://dummyjson.com/posts?limit=${limit}&skip=${skip}`, {
     next: { revalidate: 60 }

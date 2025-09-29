@@ -4,8 +4,7 @@ const nextConfig = {
     appDir: true,
   },
   typescript: {
-    // توجه: در تولید بهتر است این گزینه false باشد
-    ignoreBuildErrors: false,
+  ignoreBuildErrors: false,
   },
 }
 

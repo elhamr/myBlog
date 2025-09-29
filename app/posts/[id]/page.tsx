@@ -120,7 +120,7 @@ export default async function PostDetail({ params }: PostPageProps) {
             <div className="space-y-4">
               {comments.length > 0 ? (
                 comments.map((comment: Comment) => (
-                  <div key={comment.id} className="bg-gray-50 p-4 rounded-lg border">
+                  <div key={comment.id} className="bg-gray-50 p-4 rounded-lg border-0 shadow-2xl">
                     <div className="flex items-center gap-2 mb-2">
                       <span className="font-semibold text-gray-800">{comment.user.username}</span>
                       <span className="text-sm text-gray-500">
